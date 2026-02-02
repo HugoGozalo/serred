@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serred curso 25_26</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== POPUP FORMULARIO ===== -->
+  <div id="popup" class="popup">
+    <div class="popup-contenido">
+        <span id="cerrarPopup" class="cerrar">&times;</span>
+        <h2>Bienvenido/a</h2>
+        <p>Introduce tus datos de contacto</p>
+        <form id="formulario">
+            <input type="email" id="email" placeholder="Tu email" required>
+            <input type="number" id="edad" placeholder="Tu edad" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</div>
+
+
+    <!-- ===== CABECERA CON MENÚ ===== -->
+    <header>
+        <h1>Top 3 Mejores Personajes del Dead By Daylight</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Ejércicios</a></li>
+                <li><a href="#">Contacto para resolver dudas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== CONTENIDO PRINCIPAL ===== -->
+    <main class="galeria">
+
+        <!-- TARJETA 1 -->
+        <div class="card" data-audio="audio1.mp3">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="img1.jpg" alt="Imagen 1">
+                </div>
+                <div class="card-back">
+                    <h3>La Legion</h3>
+                    <p>Tiene una velocidad sobrehumana que le permite cazar a sus presas con mayor facilidad</p>
+
+                    
+                </div>
+            </div>
+        </div>
+
+        <!-- TARJETA 2 -->
+        <div class="card" data-audio="audio2.mp3">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="img2.jpg" alt="Imagen 2">
+                </div>
+                <div class="card-back">
+                    <h3>El Espectro</h3>
+                    <p>Su poder le permite hacerse invisible y perseguir a sus victimas</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TARJETA 3 -->
+        <div class="card" data-audio="audio3.mp3">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="img3.jpg" alt="Imagen 3">
+                </div>
+                <div class="card-back">
+                    <h3>NEMESIS</h3>
+                    <p>Uno de los mejores KIllers del dead by daylight</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer>
+        <p>IES IES JUAN DE HERRERA – El desarrollo web no es difícil</p>
+    </footer>
+
+    <audio id="audioHover"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
